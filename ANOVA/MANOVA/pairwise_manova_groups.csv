@@ -1,0 +1,13 @@
+model,mv_group
+BORUTA_MLP,A
+BORUTA_Random_Forest,B
+BORUTA_XGBOOST,C
+MLP,D
+RFE_MLP,E
+RFE_Random_Forest,F
+RFE_XGBOOST,G
+Random_Forest,H
+SFS_MLP,I
+SFS_Random_Forest,J
+SFS_XGBOOST,K
+XGBOOST,L

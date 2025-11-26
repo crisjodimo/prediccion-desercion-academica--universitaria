@@ -1,0 +1,28 @@
+run,feature,status,selected
+run2,CAMPO ESPECÍFICO_Ciencias sociales y del comportamiento,rejected,0
+run2,AÑO INGRESO,selected,1
+run2,CAMPO ESPECÍFICO_Arquitectura y construcción,selected,1
+run2,CAMPO ESPECÍFICO_Ciencias biológicas y afines,selected,1
+run2,CAMPO ESPECÍFICO_Educación,selected,1
+run2,CAMPO ESPECÍFICO_Educación comercial y administración,selected,1
+run2,CAMPO ESPECÍFICO_Ingeniería y profesiones afines,selected,1
+run2,CAMPO ESPECÍFICO_Pesca,selected,1
+run2,EDAD ICFES,selected,1
+run2,EDAD INGRESO,selected,1
+run2,ESTRATO,selected,1
+run2,INGRESO FAMILIAR,selected,1
+run2,NIVEL SISBEN,selected,1
+run2,NUM HERMANOS,selected,1
+run2,PERIODO INGRESO_1,selected,1
+run2,PERIODO INGRESO_2,selected,1
+run2,PERSONAS HOGAR,selected,1
+run2,POS HERMANOS_1,selected,1
+run2,POS HERMANOS_2,selected,1
+run2,POS HERMANOS_3,selected,1
+run2,POS HERMANOS_4,selected,1
+run2,POS HERMANOS_5,selected,1
+run2,POS HERMANOS_6,selected,1
+run2,PUNTAJE ICFES,selected,1
+run2,SEXO,selected,1
+run2,TRABAJABA ICFES,selected,1
+run2,VIVIENDA PROPIA,selected,1

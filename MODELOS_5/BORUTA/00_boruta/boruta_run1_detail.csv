@@ -1,0 +1,28 @@
+run,feature,status,accepted,tentative,rank
+run1,INGRESO FAMILIAR,accepted,1,0,1
+run1,PUNTAJE ICFES,rejected,0,0,2
+run1,EDAD INGRESO,rejected,0,0,3
+run1,AÑO INGRESO,rejected,0,0,4
+run1,NUM HERMANOS,rejected,0,0,5
+run1,EDAD ICFES,rejected,0,0,6
+run1,SEXO,rejected,0,0,7
+run1,PERSONAS HOGAR,rejected,0,0,8
+run1,CAMPO ESPECÍFICO_Ingeniería y profesiones afines,rejected,0,0,9
+run1,ESTRATO,rejected,0,0,10
+run1,NIVEL SISBEN,rejected,0,0,11
+run1,CAMPO ESPECÍFICO_Educación,rejected,0,0,12
+run1,POS HERMANOS_3,rejected,0,0,13
+run1,CAMPO ESPECÍFICO_Ciencias sociales y del comportamiento,rejected,0,0,14
+run1,CAMPO ESPECÍFICO_Educación comercial y administración,rejected,0,0,15
+run1,PERIODO INGRESO_1,rejected,0,0,16
+run1,PERIODO INGRESO_2,rejected,0,0,17
+run1,POS HERMANOS_2,rejected,0,0,18
+run1,POS HERMANOS_4,rejected,0,0,18
+run1,POS HERMANOS_5,rejected,0,0,20
+run1,VIVIENDA PROPIA,rejected,0,0,21
+run1,POS HERMANOS_6,rejected,0,0,22
+run1,CAMPO ESPECÍFICO_Arquitectura y construcción,rejected,0,0,23
+run1,CAMPO ESPECÍFICO_Ciencias biológicas y afines,rejected,0,0,24
+run1,POS HERMANOS_1,rejected,0,0,25
+run1,TRABAJABA ICFES,rejected,0,0,26
+run1,CAMPO ESPECÍFICO_Pesca,rejected,0,0,27

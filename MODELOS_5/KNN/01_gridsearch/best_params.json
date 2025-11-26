@@ -1,0 +1,8 @@
+{
+  "clf__algorithm": "ball_tree",
+  "clf__leaf_size": 15,
+  "clf__metric": "minkowski",
+  "clf__n_neighbors": 11,
+  "clf__p": 2,
+  "clf__weights": "distance"
+}
